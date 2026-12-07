@@ -11,7 +11,7 @@ NeoForge 26.3 mod that replaces Minecraft's OpenGL renderer with a native Metal 
 ## Read the doc that matches the task
 
 - [Build and tooling](docs/agents/build-and-tooling.md): before changing the Gradle setup, the native build, CI or hooks, or before moving the mod to a new Minecraft version.
-- [Verifying changes](docs/agents/verifying.md): before checking a change in the game, or before driving a dev client through the Structure Lab bridge.
+- [Verifying changes](docs/agents/verifying.md): before checking a change in the game, before driving a dev client through the Structure Lab bridge, or before reading a spark profile.
 - [Minecraft, NeoForge and Sodium lookups](docs/agents/minecraft-lookups.md): before using a Minecraft, Renderpearl, NeoForge, FML or Sodium class, method, registry id or version.
 
 ## Agent skills
